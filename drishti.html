@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मेरी वेबसाइट | स्वागत है</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0066ff, #00cc99);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            color: #0066ff;
+            margin-bottom: 10px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .service-box {
+            background: #eef5ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #0066ff;
+        }
+        .btn {
+            display: inline-block;
+            background: #0066ff;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #0052cc;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #aaa;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- मुख्य हेडर -->
+    <header>
+        <h1>आपका स्वागत है!</h1>
+        <p>यह मेरी पहली लाइव वेबसाइट है</p>
+        <a href="#contact" class="btn" style="background: white; color: #0066ff;">संपर्क करें</a>
+    </header>
+
+    <!-- मुख्य सामग्री -->
+    <div class="container">
+        
+        <!-- हमारे बारे में -->
+        <div class="card">
+            <h2>हमारे बारे में (About Us)</h2>
+            <p>यहाँ आप अपने बारे में, अपने काम या अपने बिज़नेस के बारे में जानकारी लिख सकते हैं। यह टेम्पलेट मोबाइल और कंप्यूटर दोनों पर बेहतरीन दिखने के लिए डिज़ाइन किया गया है।</p>
+        </div>
+
+        <!-- सेवाएं / खासियत -->
+        <div class="card">
+            <h2>हमारी सेवाएं (Services)</h2>
+            <div class="services">
+                <div class="service-box">
+                    <h3>सेवा 1</h3>
+                    <p>यहाँ अपनी पहली सेवा या प्रोडक्ट की जानकारी लिखें।</p>
+                </div>
+                <div class="service-box">
+                    <h3>सेवा 2</h3>
+                    <p>यहाँ अपनी दूसरी सेवा या खासियत के बारे में बताएं।</p>
+                </div>
+                <div class="service-box">
+                    <h3>सेवा 3</h3>
+                    <p>यहाँ अपनी तीसरी सेवा का विवरण जोड़ें।</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- संपर्क करें -->
+        <div class="card" id="contact">
+            <h2>संपर्क करें (Contact)</h2>
+            <p>ईमेल: example@email.com</p>
+            <p>फ़ोन / WhatsApp: +91 98765 43210</p>
+            <a href="mailto:example@email.com" class="btn">ईमेल भेजें</a>
+        </div>
+
+    </div>
+
+    <!-- फुटर -->
+    <footer>
+        <p>© 2026 मेरी वेबसाइट | सर्वाधिकार सुरक्षित</p>
+    </footer>
+
+</body>
+</html>
